@@ -1,6 +1,6 @@
 # I'm Eligio Campos
 
-I am a dedicated Computer Science student currently pursuing my Associate Degree, with plans to further my education and skills. My objective is to bring speed and quality. I am particularly enthusiastic about working with AI and integrating it into my career growth journey.
+I am learning to grow in my software developer career and in my leadership development to be able to manage a team and a project in the real world.
 
 ## 🔧 Skills & Technologies
 - **Languages:** Python, C++, SQL
